@@ -1,1 +1,6 @@
-Welcome to the mafiaonline.js wiki!
+- [API Reference](https://github.com/VityaSchel/mafiaonline.js/wiki/API-Reference)
+- [Примеры](https://github.com/VityaSchel/mafiaonline.js/wiki/Примеры)
+- [Чат]()
+- [Типы запросов]()
+- [Комната]()
+- [Пользователь]()
