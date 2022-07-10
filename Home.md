@@ -4,3 +4,4 @@
 - [Типы запросов](https://github.com/VityaSchel/mafiaonline.js/wiki/Типы%20запросов)
 - [Комната](https://github.com/VityaSchel/mafiaonline.js/wiki/Комната)
 - [Пользователь](https://github.com/VityaSchel/mafiaonline.js/wiki/Пользователь)
+- [Роли](https://github.com/VityaSchel/mafiaonline.js/wiki/Роли)
